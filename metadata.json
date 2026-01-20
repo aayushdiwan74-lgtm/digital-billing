@@ -1,0 +1,7 @@
+{
+  "name": "Raipur Digital Diary & CRM",
+  "description": "A multi-tenant SaaS for small business owners in Raipur to manage bills, udhaar (credit), and AI-personalized WhatsApp marketing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
